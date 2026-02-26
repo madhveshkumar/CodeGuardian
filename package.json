@@ -1,0 +1,27 @@
+{
+  "name": "codeguardian-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for CodeGuardian - Scalable AI-Assisted Quality Gates",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "start": "node build/index.js",
+    "watch": "tsc --watch",
+    "scan": "ts-node src/scripts/scan.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "axios": "^1.7.2",
+    "cross-spawn": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "simple-git": "^3.24.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/cross-spawn": "^6.0.2",
+    "@types/node": "^20.12.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
